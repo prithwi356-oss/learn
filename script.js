@@ -1,0 +1,6 @@
+console.log('hellow'+23)
+console.log('hellow'+78)
+console.log('45'+'56')
+console.log('45'+5)
+console.log('45'-8)
+console.log(8-'58' )

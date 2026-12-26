@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="first.js"></script>
+</head>
+<body>
+    <h3>integration og javascript</h3>
+     <!-- internal javascript not recommanded -->
+    <button onclick="window.print()">print page</button>
+    <button onclick="printpage()">internal </button>
+    <button onclick="external()">external print</button>
+
+    <script>
+        function printpage(){
+            window.print()
+        }
+
+        console.log(2+3);
+    </script>
+</body>
+</html>
